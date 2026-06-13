@@ -1,0 +1,459 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow:hidden;
+
+    height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #f8f9fa,
+    #e9ecef,
+    #dde7f2
+    );
+
+    position:relative;
+}
+
+/* =====================================
+   BACKGROUND
+===================================== */
+
+body::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(
+    rgba(43,45,66,.06) 1px,
+    transparent 1px
+    );
+
+    background-size:40px 40px;
+
+    z-index:-2;
+}
+
+/* =====================================
+   FLOATING CHEMICAL ELEMENTS
+===================================== */
+
+.bg-elements span{
+
+    position:absolute;
+
+    color:rgba(43,45,66,.12);
+
+    font-size:42px;
+
+    animation:float 8s ease-in-out infinite;
+}
+
+.bg-elements span:nth-child(1){
+    top:10%;
+    left:10%;
+}
+
+.bg-elements span:nth-child(2){
+    top:75%;
+    left:15%;
+}
+
+.bg-elements span:nth-child(3){
+    top:15%;
+    right:15%;
+}
+
+.bg-elements span:nth-child(4){
+    top:70%;
+    right:10%;
+}
+
+.bg-elements span:nth-child(5){
+    bottom:10%;
+    left:5%;
+}
+
+.bg-elements span:nth-child(6){
+    top:50%;
+    right:20%;
+}
+
+.bg-elements span:nth-child(7){
+    top:8%;
+    left:50%;
+}
+
+.bg-elements span:nth-child(8){
+    bottom:15%;
+    right:35%;
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:
+        translateY(0);
+    }
+
+    50%{
+        transform:
+        translateY(-20px);
+    }
+}
+
+/* =====================================
+   PAGE
+===================================== */
+
+.page{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:1s ease;
+}
+
+.page.active{
+
+    opacity:1;
+
+    pointer-events:auto;
+}
+
+/* =====================================
+   INTRO CARD
+===================================== */
+
+.intro-card{
+
+    width:min(90%,760px);
+
+    background:
+    rgba(255,255,255,.72);
+
+    backdrop-filter:
+    blur(12px);
+
+    border:
+    1px solid rgba(255,255,255,.5);
+
+    padding:50px;
+
+    border-radius:28px;
+
+    text-align:center;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.08);
+}
+
+.intro-card h1{
+
+    font-family:'Caveat',cursive;
+
+    font-size:72px;
+
+    color:#2b2d42;
+
+    margin-bottom:20px;
+}
+
+.intro-card p{
+
+    font-size:19px;
+
+    line-height:1.9;
+
+    color:#495057;
+}
+
+/* =====================================
+   BUTTON
+===================================== */
+
+button{
+
+    margin-top:35px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    background:
+    linear-gradient(
+    135deg,
+    #495057,
+    #2b2d42
+    );
+
+    transition:.35s;
+}
+
+button:hover{
+
+    transform:
+    translateY(-3px);
+
+    box-shadow:
+    0 12px 25px rgba(0,0,0,.15);
+}
+
+/* =====================================
+   PAGE 2
+===================================== */
+
+#page2{
+
+    background:
+    linear-gradient(
+    135deg,
+    #f8f9fa,
+    #eef2f7,
+    #dde7f2
+    );
+}
+
+/* =====================================
+   GRADUATION CARD
+===================================== */
+
+.graduation-card{
+
+    position:relative;
+
+    width:min(90%,850px);
+
+    padding:60px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ffffff,
+    #f5f7fa,
+    #dde7f2
+    );
+
+    border:
+    1px solid rgba(255,255,255,.8);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.10);
+
+    text-align:center;
+
+    animation:
+    cardFloat 5s ease-in-out infinite;
+}
+
+@keyframes cardFloat{
+
+    0%,100%{
+        transform:
+        translateY(0);
+    }
+
+    50%{
+        transform:
+        translateY(-8px);
+    }
+}
+
+.graduation-card h1{
+
+    font-family:'Caveat',cursive;
+
+    font-size:88px;
+
+    color:#2b2d42;
+
+    margin-bottom:15px;
+}
+
+.graduation-card p{
+
+    font-size:21px;
+
+    line-height:1.9;
+
+    color:#495057;
+}
+
+/* =====================================
+   STICKERS
+===================================== */
+
+.sticker{
+
+    position:absolute;
+
+    opacity:.75;
+}
+
+.sticker1{
+
+    top:25px;
+    left:25px;
+
+    font-size:38px;
+}
+
+.sticker2{
+
+    top:25px;
+    right:25px;
+
+    font-size:38px;
+}
+
+.sticker3{
+
+    bottom:25px;
+    right:30px;
+
+    font-size:45px;
+}
+
+/* =====================================
+   CONFETTI
+===================================== */
+
+.confetti{
+
+    position:absolute;
+
+    top:-50px;
+
+    font-size:28px;
+
+    animation:
+    fall linear forwards;
+}
+
+@keyframes fall{
+
+    from{
+
+        transform:
+        translateY(-50px)
+        rotate(0deg);
+
+        opacity:1;
+    }
+
+    to{
+
+        transform:
+        translateY(120vh)
+        rotate(720deg);
+
+        opacity:0;
+    }
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:768px){
+
+    .intro-card{
+
+        padding:30px 25px;
+    }
+
+    .intro-card h1{
+
+        font-size:42px;
+    }
+
+    .intro-card p{
+
+        font-size:15px;
+    }
+
+    button{
+
+        width:100%;
+    }
+
+    .graduation-card{
+
+        padding:30px 25px;
+    }
+
+    .graduation-card h1{
+
+        font-size:52px;
+    }
+
+    .graduation-card p{
+
+        font-size:15px;
+    }
+
+    .sticker{
+
+        font-size:28px !important;
+    }
+
+    .bg-elements span{
+
+        font-size:28px;
+    }
+}
+
+@media(max-width:480px){
+
+    .intro-card h1{
+
+        font-size:36px;
+    }
+
+    .graduation-card h1{
+
+        font-size:45px;
+    }
+
+    .intro-card p,
+    .graduation-card p{
+
+        font-size:14px;
+    }
+}
